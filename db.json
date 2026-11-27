@@ -133,13 +133,13 @@
       "available": true
     }
   ],
-  "users": [
+    "users": [
     {
       "name": "kolasani karthikeya ",
       "email": "kolasanichowdary06@gmail.com",
       "password": "Karthi@2006",
       "id": "NKUj4rcgRJ0"
     }
-  ]
-  
+  ],
+  "bookings": []
 }
